@@ -1,5 +1,99 @@
 [
   {
+    "id": "93abbe3a-47b2-4d75-b145-5dc79bedc11b",
+    "title": "Sonnenaufgang in der Phang-Nga-Bucht",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg/1920px-Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg/500px-Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunrise,_Koh_Yao_Noi_(island),_Phang_Nga_Bay,_Thailand.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Von der Insel Koh Yao Noi aus sieht man die Sonne über der Phang-Nga-Bucht aufgehen. Am Horizont ragen die typischen Kalkfelsen aus dem Meer.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "TH"
+    ],
+    "added": "2026-11-29T08:03:38"
+  },
+  {
+    "id": "f0455ea0-6c04-4eb5-a35e-2e3a702b6899",
+    "title": "Wat Chai Watthanaram bei Nacht",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Wat_Chai_Watthanaram_-_Ayutthaya.jpg/1920px-Wat_Chai_Watthanaram_-_Ayutthaya.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Wat_Chai_Watthanaram_-_Ayutthaya.jpg/500px-Wat_Chai_Watthanaram_-_Ayutthaya.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "JJ Harrison (https://www.jjharrison.com.au/)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wat_Chai_Watthanaram_-_Ayutthaya.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Wat Chai Watthanaram in Ayutthaya wurde im 17. Jahrhundert erbaut. Ayutthaya war einst die Hauptstadt des siamesischen Reiches. Nachts leuchten die Türme der Ruine golden.",
+    "tags": [
+      "Asien",
+      "Städte & Dörfer",
+      "TH"
+    ],
+    "added": "2026-11-29T08:03:37"
+  },
+  {
+    "id": "6dab1bfe-7408-44bc-91b6-35ecb70df10d",
+    "title": "Am Wat Arun in Bangkok",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_30.jpg/1920px-Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_30.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_30.jpg/500px-Templo_Wat_Arun%2C_Bangkok%2C_Tailandia%2C_2013-08-22%2C_DD_30.jpg",
+    "width": 1920,
+    "height": 1283,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Templo_Wat_Arun,_Bangkok,_Tailandia,_2013-08-22,_DD_30.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Wat Arun, der Tempel der Morgenröte, liegt am Ufer des Chao Phraya in Bangkok. Zu sehen ist ein reich verziertes Gebäude der Anlage zwischen kunstvoll geschnittenen Bäumen.",
+    "tags": [
+      "Asien",
+      "Städte & Dörfer",
+      "TH"
+    ],
+    "added": "2026-11-29T08:03:36"
+  },
+  {
+    "id": "8d23604e-1dd4-4bbc-9ad8-507d5647c327",
+    "title": "Longtail-Boote in der Maya Bay",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Playa_Maya%2C_Ko_Phi_Phi%2C_Tailandia%2C_2013-08-19%2C_DD_13.JPG/1920px-Playa_Maya%2C_Ko_Phi_Phi%2C_Tailandia%2C_2013-08-19%2C_DD_13.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Playa_Maya%2C_Ko_Phi_Phi%2C_Tailandia%2C_2013-08-19%2C_DD_13.JPG/500px-Playa_Maya%2C_Ko_Phi_Phi%2C_Tailandia%2C_2013-08-19%2C_DD_13.JPG",
+    "width": 1920,
+    "height": 1183,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Playa_Maya,_Ko_Phi_Phi,_Tailandia,_2013-08-19,_DD_13.JPG",
+    "site": "Wikimedia Commons",
+    "about": "In der Maya Bay auf der Insel Ko Phi Phi Leh liegen hölzerne Longtail-Boote am Strand. Die bunten Bänder am Bug sollen Glück bringen. Steile Kalkfelsen umschließen die Bucht.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "TH"
+    ],
+    "added": "2026-11-29T08:03:35"
+  },
+  {
+    "id": "71b08562-086f-4eed-a71c-7e31e4ac77c5",
+    "title": "Adventskranz am 1. Advent",
+    "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/71b08562-086f-4eed-a71c-7e31e4ac77c5.jpg",
+    "thumbUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/71b08562-086f-4eed-a71c-7e31e4ac77c5_thumb.jpg",
+    "width": 1920,
+    "height": 1047,
+    "credit": "Mit KI erzeugt (Gemini)",
+    "about": "Die erste Kerze am Adventskranz brennt. Auf dem Holztisch stehen eine dampfende Tasse und ein Weihnachtsbuch mit Lesebrille bereit, im Hintergrund leuchten Kamin und Christbaum.",
+    "tags": [
+      "Illustration"
+    ],
+    "added": "2026-11-29T08:03:34"
+  },
+  {
     "id": "953e3116-6282-472f-a347-6c5b5068ac2e",
     "title": "Die Auswirkungen der guten Regierung",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ambrogio_Lorenzetti_-_Effects_of_Good_Government_in_the_city_-_Google_Art_Project.jpg/1920px-Ambrogio_Lorenzetti_-_Effects_of_Good_Government_in_the_city_-_Google_Art_Project.jpg",
