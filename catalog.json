@@ -1,5 +1,87 @@
 [
   {
+    "id": "f7a5507c-7432-4086-9705-a0955f580a77",
+    "title": "Tufi aus der Luft",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tufi_Town.jpg/1920px-Tufi_Town.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tufi_Town.jpg/500px-Tufi_Town.jpg",
+    "width": 1920,
+    "height": 1438,
+    "credit": "Larry V. Dumlao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tufi_Town.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Das Dorf Tufi liegt auf einer grünen Landzunge an der Küste von Papua-Neuguinea. Tief ins Land reichende Meeresarme erinnern hier an Fjorde. Im Hintergrund ist die Landebahn zu sehen.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Städte & Dörfer",
+      "Natur",
+      "PG"
+    ],
+    "added": "2026-11-30T08:44:58"
+  },
+  {
+    "id": "1c788c92-ef1b-4d97-a404-b7cb409e79c4",
+    "title": "Rabaul-Vulkan am blauen Meer",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tavurvur_volcano_3.jpg/1920px-Tavurvur_volcano_3.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Tavurvur_volcano_3.jpg/500px-Tavurvur_volcano_3.jpg",
+    "width": 1920,
+    "height": 1277,
+    "credit": "Taro Taylor",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_3.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Am Rand der Rabaul-Caldera in Papua-Neuguinea stößt der Tavurvur eine helle Wolke aus. Davor leuchtet das Meer in Blau- und Türkistönen.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "PG"
+    ],
+    "added": "2026-11-30T08:44:57"
+  },
+  {
+    "id": "33ec9093-87c5-483a-8ebc-1f6da0595db9",
+    "title": "Clownfische in der Seeanemone",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg/1920px-Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg/500px-Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg",
+    "width": 1920,
+    "height": 1308,
+    "credit": "Nick Hobgood",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Clownfische leben zwischen den Fangarmen von Seeanemonen. Deren Nesselgift schadet ihnen nicht, hält aber Feinde fern. Aufgenommen wurden diese beiden in Papua-Neuguinea.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "Tiere",
+      "PG"
+    ],
+    "added": "2026-11-30T08:44:56"
+  },
+  {
+    "id": "57990525-3320-431a-9a5f-fb721d3f1154",
+    "title": "Vulkan Tavurvur",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tavurvur_volcano_edit.jpg/1920px-Tavurvur_volcano_edit.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Tavurvur_volcano_edit.jpg/500px-Tavurvur_volcano_edit.jpg",
+    "width": 1920,
+    "height": 1271,
+    "credit": "Taro Taylor  edit by Richard Bartz",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tavurvur_volcano_edit.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Tavurvur bei Rabaul in Papua-Neuguinea ist ein aktiver Vulkan. Über dem Meer steigt seine Aschewolke in den orangefarbenen Himmel. Ein Ausbruch im Jahr 1994 zerstörte große Teile der Stadt Rabaul.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "PG"
+    ],
+    "added": "2026-11-30T08:44:55"
+  },
+  {
     "id": "93abbe3a-47b2-4d75-b145-5dc79bedc11b",
     "title": "Sonnenaufgang in der Phang-Nga-Bucht",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg/1920px-Sunrise%2C_Koh_Yao_Noi_%28island%29%2C_Phang_Nga_Bay%2C_Thailand.jpg",
