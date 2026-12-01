@@ -1,5 +1,102 @@
 [
   {
+    "id": "d8239f66-6356-4ea4-bef9-ec8e6e28962b",
+    "title": "Die Schule von Athen",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Raphael_School_of_Athens.jpg/1920px-Raphael_School_of_Athens.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Raphael_School_of_Athens.jpg/500px-Raphael_School_of_Athens.jpg",
+    "width": 1920,
+    "height": 1254,
+    "credit": "Raphael",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Raphael_School_of_Athens.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Raffael malte die „Schule von Athen“ zwischen 1509 und 1511 als Fresko in den Gemächern des Papstes im Vatikan. Unter mächtigen Gewölben versammeln sich die großen Denker der Antike, in der Mitte Platon und Aristoteles. Das Bild gilt als Sinnbild der Hochrenaissance.",
+    "tags": [
+      "Kunst"
+    ],
+    "added": "2026-12-01T09:41:16"
+  },
+  {
+    "id": "b87933d6-a788-4e85-b4aa-5c7b1617c053",
+    "title": "Nebelwald an der Montagne Pelée",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/La_Montagne_Pel%C3%A9e_par_le_sentier_de_l%27Aileron_%28Morne_Rouge%2C_Martinique%29_-_07.jpg/1920px-La_Montagne_Pel%C3%A9e_par_le_sentier_de_l%27Aileron_%28Morne_Rouge%2C_Martinique%29_-_07.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/La_Montagne_Pel%C3%A9e_par_le_sentier_de_l%27Aileron_%28Morne_Rouge%2C_Martinique%29_-_07.jpg/500px-La_Montagne_Pel%C3%A9e_par_le_sentier_de_l%27Aileron_%28Morne_Rouge%2C_Martinique%29_-_07.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Thérèse Gaigé",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:La_Montagne_Pel%C3%A9e_par_le_sentier_de_l%27Aileron_(Morne_Rouge,_Martinique)_-_07.jpg",
+    "site": "Wikimedia Commons",
+    "about": "An den Hängen des Vulkans Montagne Pelée auf Martinique wächst dichter, feuchter Wald. Moose, Farne und Aufsitzerpflanzen bedecken die knorrigen Äste.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "MQ"
+    ],
+    "added": "2026-12-01T09:41:15"
+  },
+  {
+    "id": "2e2e1419-a5d0-44f5-bf86-33c8eb152aa8",
+    "title": "Palmen am Strand von Le Diamant",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rocher_du_Diamant_%28Le_Diamant%2C_Martinique%29_-_03.jpg/1920px-Rocher_du_Diamant_%28Le_Diamant%2C_Martinique%29_-_03.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Rocher_du_Diamant_%28Le_Diamant%2C_Martinique%29_-_03.jpg/500px-Rocher_du_Diamant_%28Le_Diamant%2C_Martinique%29_-_03.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Thérèse Gaigé",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Rocher_du_Diamant_(Le_Diamant,_Martinique)_-_03.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Unter Palmen blickt man am Strand von Le Diamant auf das Meer. Am Horizont ist der Diamantfelsen zu sehen.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "MQ"
+    ],
+    "added": "2026-12-01T09:41:14"
+  },
+  {
+    "id": "5495b7fd-9b03-4f05-87a6-b43fd1324ca3",
+    "title": "Bibliothek in Fort-de-France",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Schoelcher_library.jpg/1920px-Schoelcher_library.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Schoelcher_library.jpg/500px-Schoelcher_library.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Jukka",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Schoelcher_library.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Schoelcher-Bibliothek in Fort-de-France ist nach Victor Schoelcher benannt, der sich für die Abschaffung der Sklaverei einsetzte. Das verzierte Gebäude wurde zunächst in Paris gezeigt und dann auf Martinique wieder aufgebaut.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "MQ"
+    ],
+    "added": "2026-12-01T09:41:13"
+  },
+  {
+    "id": "c0078df9-e67a-4f91-b8b1-15e5e788b17e",
+    "title": "Diamantfelsen vor Martinique",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rocher_du_Diamant_Martinique.jpg/1920px-Rocher_du_Diamant_Martinique.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Rocher_du_Diamant_Martinique.jpg/500px-Rocher_du_Diamant_Martinique.jpg",
+    "width": 1920,
+    "height": 1080,
+    "credit": "G21designz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rocher_du_Diamant_Martinique.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Vor der Südküste der Karibikinsel Martinique ragt links der Rocher du Diamant, der Diamantfelsen, aus dem Meer. An den Strand rollen helle Wellen.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "MQ"
+    ],
+    "added": "2026-12-01T09:41:12"
+  },
+  {
     "id": "f7a5507c-7432-4086-9705-a0955f580a77",
     "title": "Tufi aus der Luft",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Tufi_Town.jpg/1920px-Tufi_Town.jpg",
