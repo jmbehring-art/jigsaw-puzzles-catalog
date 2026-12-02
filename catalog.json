@@ -1,5 +1,86 @@
 [
   {
+    "id": "8333fda8-79cb-4d69-a60b-5e0471c1b32e",
+    "title": "Schloss Frederiksborg mit Barockgarten",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Frederiksborg_slot_2010_a.jpg/1920px-Frederiksborg_slot_2010_a.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Frederiksborg_slot_2010_a.jpg/500px-Frederiksborg_slot_2010_a.jpg",
+    "width": 1920,
+    "height": 1125,
+    "credit": "Luis Antonio Carrasc…",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Frederiksborg_slot_2010_a.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Schloss Frederiksborg in Hillerød ließ König Christian IV. Anfang des 17. Jahrhunderts erbauen. Das Renaissanceschloss aus rotem Backstein steht auf drei Inseln im Schlosssee. Davor liegt ein Barockgarten mit Wasserspielen.",
+    "tags": [
+      "Europa",
+      "Burgen & Schlösser",
+      "DK"
+    ],
+    "added": "2026-12-02T09:21:26"
+  },
+  {
+    "id": "1395d1a2-2367-4944-8051-bf0087217254",
+    "title": "Leuchtturm Rubjerg Knude in den Dünen",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Rubjerg_Knude_Fyr%2C_Hj%C3%B8rring%2C_Denmark%2C_1807072231%2C_ako.jpg/1920px-Rubjerg_Knude_Fyr%2C_Hj%C3%B8rring%2C_Denmark%2C_1807072231%2C_ako.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Rubjerg_Knude_Fyr%2C_Hj%C3%B8rring%2C_Denmark%2C_1807072231%2C_ako.jpg/500px-Rubjerg_Knude_Fyr%2C_Hj%C3%B8rring%2C_Denmark%2C_1807072231%2C_ako.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Ansgar Koreng",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rubjerg_Knude_Fyr,_Hj%C3%B8rring,_Denmark,_1807072231,_ako.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Leuchtturm Rubjerg Knude an der Nordseeküste Jütlands steht mitten in einer Wanderdüne. Der Sand hat ihn zeitweise fast verschüttet. Weil die Steilküste immer näher rückte, wurde der Turm 2019 auf Schienen ins Landesinnere verschoben.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "DK"
+    ],
+    "added": "2026-12-02T09:21:25"
+  },
+  {
+    "id": "14c5f24c-0964-4248-be42-324342462ce2",
+    "title": "Kreidefelsen von Møns Klint",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/M%C3%B8ns_Klint_chalk_cliffs_3.jpg/1920px-M%C3%B8ns_Klint_chalk_cliffs_3.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/M%C3%B8ns_Klint_chalk_cliffs_3.jpg/500px-M%C3%B8ns_Klint_chalk_cliffs_3.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:M%C3%B8ns_Klint_chalk_cliffs_3.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Kreidefelsen von Møns Klint ragen auf der Insel Møn bis zu 120 Meter über die Ostsee. Oben wächst dichter Buchenwald, unten liegen Feuersteine am Strand.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "DK"
+    ],
+    "added": "2026-12-02T09:21:24"
+  },
+  {
+    "id": "487dd222-d396-4593-a705-adb5957a820d",
+    "title": "Bunte Giebelhäuser am Nyhavn",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nyhavn%2C_Copenhagen%2C_20220616_1932_6619.jpg/1920px-Nyhavn%2C_Copenhagen%2C_20220616_1932_6619.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Nyhavn%2C_Copenhagen%2C_20220616_1932_6619.jpg/500px-Nyhavn%2C_Copenhagen%2C_20220616_1932_6619.jpg",
+    "width": 1920,
+    "height": 1281,
+    "credit": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nyhavn,_Copenhagen,_20220616_1932_6619.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Nyhavn in Kopenhagen ist ein Kanal aus dem 17. Jahrhundert. An seinem Ufer stehen farbenfrohe Giebelhäuser mit Cafés, davor liegen alte Holzschiffe. Der Märchendichter Hans Christian Andersen hat hier mehrere Jahre gewohnt.",
+    "tags": [
+      "Europa",
+      "Städte & Dörfer",
+      "Urlaubsziele",
+      "DK"
+    ],
+    "added": "2026-12-02T09:21:23"
+  },
+  {
     "id": "d8239f66-6356-4ea4-bef9-ec8e6e28962b",
     "title": "Die Schule von Athen",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Raphael_School_of_Athens.jpg/1920px-Raphael_School_of_Athens.jpg",
