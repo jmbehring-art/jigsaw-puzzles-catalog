@@ -1,5 +1,87 @@
 [
   {
+    "id": "ba3b3743-f961-4223-b5a6-e77dcc69be26",
+    "title": "Bucht von Copacabana am Titicacasee",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Playa_de_Copacabana%2C_Bolivia.jpg/1920px-Playa_de_Copacabana%2C_Bolivia.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Playa_de_Copacabana%2C_Bolivia.jpg/500px-Playa_de_Copacabana%2C_Bolivia.jpg",
+    "width": 1920,
+    "height": 1274,
+    "credit": "Samarasiña",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Playa_de_Copacabana,_Bolivia.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Das Städtchen Copacabana liegt an einer Bucht des Titicacasees auf rund 3800 Metern Höhe. Von hier fahren Boote zur Sonneninsel, die in der Sage der Inka als Geburtsort der Sonne gilt.",
+    "tags": [
+      "Südamerika",
+      "Städte & Dörfer",
+      "BO"
+    ],
+    "added": "2026-12-03T09:20:55"
+  },
+  {
+    "id": "0220ea45-cadd-41d5-a2fc-62efac0d95ee",
+    "title": "Kathedrale von Sucre",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Catedral_%28plaza_principal_Sucre_%29.jpg/1920px-Catedral_%28plaza_principal_Sucre_%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Catedral_%28plaza_principal_Sucre_%29.jpg/500px-Catedral_%28plaza_principal_Sucre_%29.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Maria Cristina Tajima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Catedral_(plaza_principal_Sucre_).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Kathedrale steht am Hauptplatz von Sucre, der verfassungsmäßigen Hauptstadt Boliviens. Wegen ihrer weiß gekalkten Kolonialbauten heißt die Stadt auch „die weiße Stadt“. Die Altstadt gehört zum UNESCO-Welterbe.",
+    "tags": [
+      "Südamerika",
+      "Städte & Dörfer",
+      "Kirchen",
+      "BO"
+    ],
+    "added": "2026-12-03T09:20:54"
+  },
+  {
+    "id": "819200be-ce77-4c86-b618-8dcab4358d65",
+    "title": "Laguna Verde am Vulkan Licancabur",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Laguna_Verde%2C_Bolivia%2C_2016-02-02%2C_DD_74.JPG/1920px-Laguna_Verde%2C_Bolivia%2C_2016-02-02%2C_DD_74.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Laguna_Verde%2C_Bolivia%2C_2016-02-02%2C_DD_74.JPG/500px-Laguna_Verde%2C_Bolivia%2C_2016-02-02%2C_DD_74.JPG",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Laguna_Verde,_Bolivia,_2016-02-02,_DD_74.JPG",
+    "site": "Wikimedia Commons",
+    "about": "Die Laguna Verde liegt auf über 4300 Metern im Südwesten Boliviens. Je nach Wind und Licht schimmert ihr mineralreiches Wasser grünlich. Dahinter erhebt sich der Vulkan Licancabur an der Grenze zu Chile.",
+    "tags": [
+      "Südamerika",
+      "Natur",
+      "BO"
+    ],
+    "added": "2026-12-03T09:20:53"
+  },
+  {
+    "id": "af524ab7-c7cb-450a-a88e-c8360a4a92ab",
+    "title": "Spiegelung im Salar de Uyuni",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG/1920px-Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG/500px-Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni,_Bolivia,_2016-02-04,_DD_10-12_HDR.JPG",
+    "site": "Wikimedia Commons",
+    "about": "Der Salar de Uyuni im Hochland Boliviens ist die größte Salzpfanne der Erde. In der Regenzeit steht eine dünne Wasserschicht auf dem Salz und wird zu einem riesigen Spiegel für Himmel und Berge.",
+    "tags": [
+      "Südamerika",
+      "Natur",
+      "Urlaubsziele",
+      "BO"
+    ],
+    "added": "2026-12-03T09:20:52"
+  },
+  {
     "id": "8333fda8-79cb-4d69-a60b-5e0471c1b32e",
     "title": "Schloss Frederiksborg mit Barockgarten",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Frederiksborg_slot_2010_a.jpg/1920px-Frederiksborg_slot_2010_a.jpg",
