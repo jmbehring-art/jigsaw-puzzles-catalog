@@ -1,5 +1,87 @@
 [
   {
+    "id": "e43a9da7-0143-4e4e-aeee-e185ea55b57b",
+    "title": "Köcherbaumwald bei Keetmanshoop",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/K%C3%B6cherbaumwald-01.jpg/1920px-K%C3%B6cherbaumwald-01.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/K%C3%B6cherbaumwald-01.jpg/500px-K%C3%B6cherbaumwald-01.jpg",
+    "width": 1920,
+    "height": 1275,
+    "credit": "Hans Stieglitz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6cherbaumwald-01.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Köcherbäume sind eigentlich Aloen und wachsen zwischen dunklen Felsblöcken im Süden Namibias. Ihren Namen haben sie, weil man aus ihren hohlen Ästen früher Köcher für Pfeile machte.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "NA"
+    ],
+    "added": "2026-12-04T08:38:26"
+  },
+  {
+    "id": "6561dc09-7348-48df-9798-3b3246e88a36",
+    "title": "Christuskirche in Windhoek",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_01.jpg/1920px-Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_01.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_01.jpg/500px-Iglesia_de_Cristo%2C_Windhoek%2C_Namibia%2C_2018-08-04%2C_DD_01.jpg",
+    "width": 1920,
+    "height": 1346,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Cristo,_Windhoek,_Namibia,_2018-08-04,_DD_01.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die evangelische Christuskirche ist das Wahrzeichen von Windhoek, der Hauptstadt Namibias. Sie wurde zu Beginn des 20. Jahrhunderts aus Sandstein der Umgebung erbaut.",
+    "tags": [
+      "Afrika",
+      "Städte & Dörfer",
+      "Kirchen",
+      "NA"
+    ],
+    "added": "2026-12-04T08:38:25"
+  },
+  {
+    "id": "ed79b1e3-dec6-455f-95cd-5110063c612b",
+    "title": "Elefanten an der Wasserstelle",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/1920px-079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/500px-079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Afrikanische Elefanten trinken an einer Wasserstelle im Etosha-Nationalpark. Der Park im Norden Namibias ist einer der bekanntesten Wildparks Afrikas. In der Trockenzeit versammeln sich die Tiere an den wenigen Wasserlöchern.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "Tiere",
+      "NA"
+    ],
+    "added": "2026-12-04T08:38:24"
+  },
+  {
+    "id": "c10be71e-28df-47d4-b5ff-5145e5f2b1fa",
+    "title": "Abgestorbener Baum im Deadvlei",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dead_Vlei%2C_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_085.jpg/1920px-Dead_Vlei%2C_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_085.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dead_Vlei%2C_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_085.jpg/500px-Dead_Vlei%2C_Sossusvlei%2C_Namibia%2C_2018-08-06%2C_DD_085.jpg",
+    "width": 1920,
+    "height": 1284,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dead_Vlei,_Sossusvlei,_Namibia,_2018-08-06,_DD_085.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Im Deadvlei in der Namib-Wüste stehen abgestorbene Kameldornbäume auf einer weißen Tonpfanne. Dahinter leuchten rote Sanddünen, die zu den höchsten der Welt gehören. Wegen der trockenen Luft verrotten die Bäume seit Jahrhunderten kaum.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "NA"
+    ],
+    "added": "2026-12-04T08:38:23"
+  },
+  {
     "id": "ba3b3743-f961-4223-b5a6-e77dcc69be26",
     "title": "Bucht von Copacabana am Titicacasee",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Playa_de_Copacabana%2C_Bolivia.jpg/1920px-Playa_de_Copacabana%2C_Bolivia.jpg",
