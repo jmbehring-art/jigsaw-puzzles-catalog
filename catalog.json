@@ -1,5 +1,113 @@
 [
   {
+    "id": "c2d36c24-ee3c-43c4-b4e3-85b6fc62f389",
+    "title": "Strandhütte unter Palmen",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/DSC01710_Hut_on_beach_in_Samoa.jpg/1920px-DSC01710_Hut_on_beach_in_Samoa.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/DSC01710_Hut_on_beach_in_Samoa.jpg/500px-DSC01710_Hut_on_beach_in_Samoa.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Claire Charters",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC01710_Hut_on_beach_in_Samoa.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Unter Palmen steht am Strand eine offene Hütte mit Strohdach. Solche Fale ohne Wände sind typisch für Samoa: Die Meeresbrise weht hindurch und hält sie angenehm kühl.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "WS"
+    ],
+    "added": "2026-12-06T02:58:46"
+  },
+  {
+    "id": "cdb3841a-7aef-42a5-814b-4ede061c615e",
+    "title": "Badeloch mit Holzleiter",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DSC01634_Water_hole_in_Samoa.jpg/1920px-DSC01634_Water_hole_in_Samoa.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DSC01634_Water_hole_in_Samoa.jpg/500px-DSC01634_Water_hole_in_Samoa.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Claire Charters",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC01634_Water_hole_in_Samoa.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Eine lange Holzleiter führt hinab in ein tiefes, mit Meerwasser gefülltes Felsloch im dunklen Vulkangestein Samoas. Das klare Wasser schimmert türkis, ringsum wachsen Farne und Ranken.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "WS"
+    ],
+    "added": "2026-12-06T02:58:45"
+  },
+  {
+    "id": "82315e51-5638-4edf-a56b-8841a8a197c4",
+    "title": "Steg in der Lagune",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC01441_Pier_and_island_in_Samoa.jpg/1920px-DSC01441_Pier_and_island_in_Samoa.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DSC01441_Pier_and_island_in_Samoa.jpg/500px-DSC01441_Pier_and_island_in_Samoa.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Claire Charters",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC01441_Pier_and_island_in_Samoa.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Ein hölzerner Steg führt hinaus in die türkisfarbene Lagune Samoas, am Horizont liegt eine kleine, flache Insel. Korallenriffe schützen viele Strände der Inseln vor den Wellen des Pazifiks.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "WS"
+    ],
+    "added": "2026-12-06T02:58:44"
+  },
+  {
+    "id": "5d4ca51d-05ac-4ee6-ac68-b1ea4fb9edfa",
+    "title": "Wasserfall auf Samoa",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/DSC01177_Waterfall_in_Samoa.jpg/1920px-DSC01177_Waterfall_in_Samoa.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/DSC01177_Waterfall_in_Samoa.jpg/500px-DSC01177_Waterfall_in_Samoa.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Claire Charters",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC01177_Waterfall_in_Samoa.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Auf den Inseln Samoas im Südpazifik stürzen viele Wasserfälle aus dem dichten Regenwald in kleine Becken. Das warme, feuchte Klima lässt Moos und Farne an den Felswänden üppig wachsen.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "WS"
+    ],
+    "added": "2026-12-06T02:58:43"
+  },
+  {
+    "id": "147f8f3b-dac0-4beb-88c9-d75560983c46",
+    "title": "Adventskranz am 2. Advent",
+    "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/147f8f3b-dac0-4beb-88c9-d75560983c46.jpg",
+    "thumbUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/147f8f3b-dac0-4beb-88c9-d75560983c46_thumb.jpg",
+    "width": 1920,
+    "height": 1047,
+    "credit": "Mit KI erzeugt (Gemini)",
+    "about": "Zwei Kerzen brennen am Adventskranz, der mit Orangenscheiben, Zimtstangen und roten Beeren geschmückt ist. Daneben steht eine Schale mit Walnüssen, dahinter knistert das Kaminfeuer.",
+    "tags": [
+      "Illustration"
+    ],
+    "added": "2026-12-06T02:58:42"
+  },
+  {
+    "id": "ee8519f1-cd08-4f20-b6a9-afc5c0347b74",
+    "title": "Nikolaus mit Rentierschlitten",
+    "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/ee8519f1-cd08-4f20-b6a9-afc5c0347b74.jpg",
+    "thumbUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/ee8519f1-cd08-4f20-b6a9-afc5c0347b74_thumb.jpg",
+    "width": 1920,
+    "height": 1047,
+    "credit": "Mit KI erzeugt (Gemini)",
+    "about": "Der Nikolaus fährt mit einem Schlitten voller Geschenke durch eine verschneite Berglandschaft. Zwei Rentiere ziehen ihn, und am Schlitten leuchten kleine Laternen.",
+    "tags": [
+      "Illustration"
+    ],
+    "added": "2026-12-06T02:58:41"
+  },
+  {
     "id": "60839a30-3c8d-4eb0-a036-7ff88e5b05d5",
     "title": "Die Mühle von Wijk bij Duurstede",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/De_molen_bij_Wijk_bij_Duurstede%2C_SK-C-211.jpg/1920px-De_molen_bij_Wijk_bij_Duurstede%2C_SK-C-211.jpg",
