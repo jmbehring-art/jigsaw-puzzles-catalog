@@ -1,5 +1,87 @@
 [
   {
+    "id": "de5f1772-d64c-480e-8d58-a5271f8da3ae",
+    "title": "Roque Cinchado vor dem Teide",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Roque_Cinchado_mit_Teide.jpg/1920px-Roque_Cinchado_mit_Teide.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Roque_Cinchado_mit_Teide.jpg/500px-Roque_Cinchado_mit_Teide.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Roque_Cinchado_mit_Teide.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Roque Cinchado ist eine bizarr geformte Felsnadel in der Caldera Las Cañadas auf Teneriffa. Hinter ihm erhebt sich der Teide, mit 3715 Metern der höchste Berg Spaniens. Die Landschaft aus erstarrter Lava gehört zum Nationalpark Teide, einem UNESCO-Welterbe.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "Urlaubsziele",
+      "ES"
+    ],
+    "added": "2026-12-09T07:04:55"
+  },
+  {
+    "id": "173bb557-34a7-4961-abe7-31d2a2b30759",
+    "title": "Am Seawall von Georgetown",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Georgetown_seawall_and_beach_%2823625682566%29.jpg/1920px-Georgetown_seawall_and_beach_%2823625682566%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Georgetown_seawall_and_beach_%2823625682566%29.jpg/500px-Georgetown_seawall_and_beach_%2823625682566%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Dan Sloan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Georgetown_seawall_and_beach_(23625682566).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Guyanas Hauptstadt Georgetown liegt an der Atlantikküste zum Teil unter dem Meeresspiegel bei Flut. Eine lange Ufermauer, der Seawall, schützt die Stadt vor dem Meer. Auf der Promenade laden Bänke zum Ausruhen ein, im Wind biegt sich eine junge Palme.",
+    "tags": [
+      "Südamerika",
+      "Städte & Dörfer",
+      "GY"
+    ],
+    "added": "2026-12-09T07:04:54"
+  },
+  {
+    "id": "d81ff648-be18-4acb-a40c-148116841d0f",
+    "title": "St.-Georgs-Kathedrale in Georgetown",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20191121_Guyana_0048_Georgetown_sRGB_%2849295795336%29.jpg/1920px-20191121_Guyana_0048_Georgetown_sRGB_%2849295795336%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20191121_Guyana_0048_Georgetown_sRGB_%2849295795336%29.jpg/500px-20191121_Guyana_0048_Georgetown_sRGB_%2849295795336%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Dan Lundberg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20191121_Guyana_0048_Georgetown_sRGB_(49295795336).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die anglikanische St.-Georgs-Kathedrale in Guyanas Hauptstadt Georgetown gilt als eine der höchsten Holzkirchen der Welt. Sie wurde Ende des 19. Jahrhunderts im neugotischen Stil erbaut; ihr weißer Anstrich und die spitzen Fenster prägen das Stadtbild.",
+    "tags": [
+      "Südamerika",
+      "Kirchen",
+      "Städte & Dörfer",
+      "GY"
+    ],
+    "added": "2026-12-09T07:04:53"
+  },
+  {
+    "id": "0c834baf-d629-4a9e-909c-6cb6901da21e",
+    "title": "Kaieteur-Fälle im Regenwald",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kaieteur_Falls%2C_Guyana_%2823035888153%29.jpg/1920px-Kaieteur_Falls%2C_Guyana_%2823035888153%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kaieteur_Falls%2C_Guyana_%2823035888153%29.jpg/500px-Kaieteur_Falls%2C_Guyana_%2823035888153%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Dan Sloan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kaieteur_Falls,_Guyana_(23035888153).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Kaieteur-Fälle in Guyana stürzen über 200 Meter tief in eine Schlucht im Regenwald. Gemessen an Höhe und Wassermenge zählen sie zu den mächtigsten Wasserfällen der Welt.",
+    "tags": [
+      "Südamerika",
+      "Natur",
+      "GY"
+    ],
+    "added": "2026-12-09T07:04:52"
+  },
+  {
     "id": "5c761562-1924-4b1a-bdf9-39c4f311bcc2",
     "title": "Einfahrt zum Canal Grande",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Canaletto_-_The_Entrance_to_the_Grand_Canal%2C_Venice_-_56.2_-_Museum_of_Fine_Arts.jpg/1920px-Canaletto_-_The_Entrance_to_the_Grand_Canal%2C_Venice_-_56.2_-_Museum_of_Fine_Arts.jpg",
