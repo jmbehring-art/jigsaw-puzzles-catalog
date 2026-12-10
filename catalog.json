@@ -1,5 +1,87 @@
 [
   {
+    "id": "63639c4e-3a20-42a5-86e3-38dff5426056",
+    "title": "Libysche Küste von oben",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Libyan_coast_I.jpg/1920px-Libyan_coast_I.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Libyan_coast_I.jpg/500px-Libyan_coast_I.jpg",
+    "width": 1920,
+    "height": 1082,
+    "credit": "Smiley.toerist",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Libyan_coast_I.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Aus dem Flugzeug sieht man die lange Küste Libyens: Das tiefblaue Mittelmeer trifft auf das trockene, rötliche Land, darüber schweben kleine Schönwetterwolken.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "LY"
+    ],
+    "added": "2026-12-10T08:40:05"
+  },
+  {
+    "id": "caf339b7-2e04-4955-be37-4382df643a96",
+    "title": "Säulen im Abendlicht",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Tarjan_baths_%28Temple_of_Apollo%2C_Cyrene%2C_Libya%29.jpg/1920px-Tarjan_baths_%28Temple_of_Apollo%2C_Cyrene%2C_Libya%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Tarjan_baths_%28Temple_of_Apollo%2C_Cyrene%2C_Libya%29.jpg/500px-Tarjan_baths_%28Temple_of_Apollo%2C_Cyrene%2C_Libya%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Saleh Tarab",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tarjan_baths_(Temple_of_Apollo,_Cyrene,_Libya).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Im Heiligtum des Apollon in Kyrene stehen noch die Säulen antiker Bäder. Die tief stehende Sonne taucht die Ruinen und die grünen Hügel in warmes Licht.",
+    "tags": [
+      "Afrika",
+      "Geschichte",
+      "LY"
+    ],
+    "added": "2026-12-10T08:40:04"
+  },
+  {
+    "id": "6153ea38-ddc9-4c75-baed-4bebdad2768d",
+    "title": "Ruinenstadt Kyrene",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Cyrene_view.jpg/1920px-Cyrene_view.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Cyrene_view.jpg/500px-Cyrene_view.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "joepyrek",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cyrene_view.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Auf einer Hochebene über dem Mittelmeer liegen die weitläufigen Ruinen von Kyrene. Zwischen Kiefern erkennt man Straßen, Häuser und Tempel der antiken Stadt.",
+    "tags": [
+      "Afrika",
+      "Städte & Dörfer",
+      "Geschichte",
+      "LY"
+    ],
+    "added": "2026-12-10T08:40:03"
+  },
+  {
+    "id": "8750de69-ef0a-43bb-a3cd-c9be3a0f73f0",
+    "title": "Zeustempel von Kyrene",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Zeus_in_Cyrene-libya.jpg/1920px-Temple_of_Zeus_in_Cyrene-libya.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Temple_of_Zeus_in_Cyrene-libya.jpg/500px-Temple_of_Zeus_in_Cyrene-libya.jpg",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Lxi.59",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Zeus_in_Cyrene-libya.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Zeustempel von Kyrene im Osten Libyens war einst größer als der Parthenon in Athen. Die griechische Stadt wurde im 7. Jahrhundert vor Christus gegründet; ihre Ruinen gehören zum UNESCO-Welterbe.",
+    "tags": [
+      "Afrika",
+      "Städte & Dörfer",
+      "Geschichte",
+      "LY"
+    ],
+    "added": "2026-12-10T08:40:02"
+  },
+  {
     "id": "de5f1772-d64c-480e-8d58-a5271f8da3ae",
     "title": "Roque Cinchado vor dem Teide",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Roque_Cinchado_mit_Teide.jpg/1920px-Roque_Cinchado_mit_Teide.jpg",
