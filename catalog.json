@@ -1,5 +1,82 @@
 [
   {
+    "id": "3fd996c6-e4d0-4f10-a525-9bf8dccbab1c",
+    "title": "Blick auf die Bucht von Pozzuoli",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_%281803%29.jpg/1920px-Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_%281803%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_%281803%29.jpg/500px-Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_%281803%29.jpg",
+    "width": 1920,
+    "height": 1367,
+    "credit": "Jacob Philipp Hackert",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_(1803).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Jakob Philipp Hackert war Hofmaler des Königs von Neapel und ein Freund Goethes. 1803 malte er die Bucht von Pozzuoli bei Neapel mit klarem Licht, sorgfältig gezeichneten Bäumen und weitem Blick bis zu den Inseln – ganz im Sinn des Klassizismus, der ideale, ruhige Landschaften suchte.",
+    "tags": [
+      "Kunst"
+    ],
+    "added": "2026-12-12T09:42:27"
+  },
+  {
+    "id": "b7a31163-b47e-407e-8d45-6e1bc66a2e5b",
+    "title": "Strohdachhütte am Meer",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vanuatu_fare_%2816742339851%29.jpg/1920px-Vanuatu_fare_%2816742339851%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vanuatu_fare_%2816742339851%29.jpg/500px-Vanuatu_fare_%2816742339851%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Simon_sees from Australia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vanuatu_fare_(16742339851).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Eine offene Hütte mit Strohdach steht auf einer grünen Wiese über dem Meer, umgeben von Schraubenbäumen. Solche schattigen Unterstände sind auf den Inseln Vanuatus ein beliebter Treffpunkt.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "VU"
+    ],
+    "added": "2026-12-12T09:42:26"
+  },
+  {
+    "id": "fa040af2-9edd-41a2-af94-7af84c44c5ff",
+    "title": "Bunte Kajaks am Strand",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vanuatu_kayaks_%2816123371453%29.jpg/1920px-Vanuatu_kayaks_%2816123371453%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vanuatu_kayaks_%2816123371453%29.jpg/500px-Vanuatu_kayaks_%2816123371453%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Simon_sees from Australia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vanuatu_kayaks_(16123371453).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Rote, gelbe, blaue und lila Kajaks liegen am Sandstrand einer Lagune auf Vanuatu bereit. Das ruhige, warme Wasser hinter den Korallenriffen lädt zu Ausflügen entlang der Küste ein.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "VU"
+    ],
+    "added": "2026-12-12T09:42:25"
+  },
+  {
+    "id": "6e15f5d9-7c05-45eb-ac53-fd95f72aedb6",
+    "title": "Sonnenaufgang auf Vanuatu",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vanuatu_sunrise_%2816536086637%29.jpg/1920px-Vanuatu_sunrise_%2816536086637%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Vanuatu_sunrise_%2816536086637%29.jpg/500px-Vanuatu_sunrise_%2816536086637%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Simon_sees from Australia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vanuatu_sunrise_(16536086637).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Hinter Palmen und Schraubenbäumen geht über einer Lagune von Vanuatu die Sonne auf. Der Inselstaat im Südpazifik besteht aus über achtzig Inseln, viele davon vulkanischen Ursprungs.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "VU"
+    ],
+    "added": "2026-12-12T09:42:24"
+  },
+  {
     "id": "15df8f53-366c-4685-8a5a-1d4ae785a2d1",
     "title": "Sonnenaufgang bei Al Wakra",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sunrise_in_AlWakra_Beach.jpg/1920px-Sunrise_in_AlWakra_Beach.jpg",
