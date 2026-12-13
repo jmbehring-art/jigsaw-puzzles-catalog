@@ -1,5 +1,99 @@
 [
   {
+    "id": "b1946530-600f-486b-acee-01499732554c",
+    "title": "Kuppel von San Francisco",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CupulaIglesiaSanFrancisco.JPG/1920px-CupulaIglesiaSanFrancisco.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CupulaIglesiaSanFrancisco.JPG/500px-CupulaIglesiaSanFrancisco.JPG",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Ayaita",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:CupulaIglesiaSanFrancisco.JPG",
+    "site": "Wikimedia Commons",
+    "about": "Die verzierte Kuppel der Kirche San Francisco ragt in der Altstadt von Panama-Stadt in den tiefblauen Himmel. Die Altstadt mit ihren Kirchen und Plätzen gehört zum UNESCO-Welterbe.",
+    "tags": [
+      "Nordamerika",
+      "Kirchen",
+      "PA"
+    ],
+    "added": "2026-12-13T07:15:18"
+  },
+  {
+    "id": "44255576-c41e-4f72-961c-60f556c6cf55",
+    "title": "Palmenstrand in Bocas del Toro",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bocas_del_Toro%2C_Panama_%28Unsplash%29.jpg/1920px-Bocas_del_Toro%2C_Panama_%28Unsplash%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bocas_del_Toro%2C_Panama_%28Unsplash%29.jpg/500px-Bocas_del_Toro%2C_Panama_%28Unsplash%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Evan Kirby evankirby2",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Bocas_del_Toro,_Panama_(Unsplash).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Am Strand der Inselgruppe Bocas del Toro rollen Wellen auf den dunklen Sand, dahinter wachsen Kokospalmen und dichter Regenwald bis ans Wasser.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "PA"
+    ],
+    "added": "2026-12-13T07:15:17"
+  },
+  {
+    "id": "22850872-e4f7-423c-910d-62c002c64ca1",
+    "title": "Bocas del Toro von oben",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bocas_del_Toro_Panama_6.jpg/1920px-Bocas_del_Toro_Panama_6.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bocas_del_Toro_Panama_6.jpg/500px-Bocas_del_Toro_Panama_6.jpg",
+    "width": 1920,
+    "height": 1439,
+    "credit": "Dronepicr",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bocas_del_Toro_Panama_6.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Aus der Luft sieht man die Stadt Bocas del Toro auf einer Insel in der Karibik. Viele Häuser mit roten Dächern stehen auf Pfählen über dem türkisfarbenen Wasser, an den Stegen liegen Boote.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "PA"
+    ],
+    "added": "2026-12-13T07:15:16"
+  },
+  {
+    "id": "c1a4ae52-62a9-4405-a061-eec18b071d55",
+    "title": "Strand der Insel Taboga",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/TabogaBeach.JPG/1920px-TabogaBeach.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/TabogaBeach.JPG/500px-TabogaBeach.JPG",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Ayaita",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:TabogaBeach.JPG",
+    "site": "Wikimedia Commons",
+    "about": "Bunte Häuser ziehen sich auf der Insel Taboga vor der Küste von Panama-Stadt den grünen Hang hinauf. Wegen ihrer vielen Blumen wird sie auch Blumeninsel genannt; vor dem Strand schaukeln kleine Boote.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "PA"
+    ],
+    "added": "2026-12-13T07:15:15"
+  },
+  {
+    "id": "fa14a479-dd91-4075-aab2-68ed0dc19607",
+    "title": "Adventskranz am 3. Advent",
+    "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/fa14a479-dd91-4075-aab2-68ed0dc19607.jpg",
+    "thumbUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/fa14a479-dd91-4075-aab2-68ed0dc19607_thumb.jpg",
+    "width": 1920,
+    "height": 1072,
+    "credit": "Mit KI erzeugt (Gemini)",
+    "about": "Drei Kerzen brennen am Adventskranz mit Orangenscheiben, Zimtstangen und Samtschleife. Im Hintergrund leuchten Kamin und Christbaum, vor dem Fenster liegt Schnee.",
+    "tags": [
+      "Illustration"
+    ],
+    "added": "2026-12-13T07:15:14"
+  },
+  {
     "id": "3fd996c6-e4d0-4f10-a525-9bf8dccbab1c",
     "title": "Blick auf die Bucht von Pozzuoli",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_%281803%29.jpg/1920px-Jakob_Philipp_Hackert_-_Blick_auf_die_Bucht_von_Pozzuoli_%281803%29.jpg",
