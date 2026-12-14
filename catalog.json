@@ -1,5 +1,86 @@
 [
   {
+    "id": "d0da6575-e795-4557-919f-ec874cdff761",
+    "title": "Killary Harbour",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Killary_Harbour_%282014%29.jpg/1920px-Killary_Harbour_%282014%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Killary_Harbour_%282014%29.jpg/500px-Killary_Harbour_%282014%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "JoachimKohler-HB",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Killary_Harbour_(2014).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Vom Boot aus blickt man über das Kielwasser in den Killary Harbour, einen der wenigen Fjorde Irlands. Grüne Berge säumen das lange, schmale Gewässer zwischen den Grafschaften Galway und Mayo; am Heck weht die irische Flagge.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "IE"
+    ],
+    "added": "2026-12-14T05:24:17"
+  },
+  {
+    "id": "e453c748-b730-4cdd-b677-edb0c13e245e",
+    "title": "Dolmen von Poulnabrone",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Poulnabrone_dolmen_02.jpg/1920px-Poulnabrone_dolmen_02.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Poulnabrone_dolmen_02.jpg/500px-Poulnabrone_dolmen_02.jpg",
+    "width": 1920,
+    "height": 1278,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Poulnabrone_dolmen_02.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Dolmen von Poulnabrone steht in der kargen Kalksteinlandschaft des Burren. Das Steingrab aus aufrechten Platten und einem großen Deckstein ist über 5000 Jahre alt.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "IE"
+    ],
+    "mystery": true,
+    "added": "2026-12-14T05:24:16"
+  },
+  {
+    "id": "f7611be4-f1e8-4b0a-ace0-3bd8b4eea62e",
+    "title": "Rock of Cashel",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ireland_Rock_of_Cashel_BW_2025-09-14_15-42-11.jpg/1920px-Ireland_Rock_of_Cashel_BW_2025-09-14_15-42-11.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ireland_Rock_of_Cashel_BW_2025-09-14_15-42-11.jpg/500px-Ireland_Rock_of_Cashel_BW_2025-09-14_15-42-11.jpg",
+    "width": 1920,
+    "height": 1277,
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ireland_Rock_of_Cashel_BW_2025-09-14_15-42-11.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Auf einem Kalksteinfelsen in der Grafschaft Tipperary thronen die mittelalterlichen Mauern des Rock of Cashel. Hier saßen einst die Könige von Munster, später entstanden Kathedrale, Kapelle und ein Rundturm.",
+    "tags": [
+      "Europa",
+      "Burgen & Schlösser",
+      "IE"
+    ],
+    "added": "2026-12-14T05:24:15"
+  },
+  {
+    "id": "96d2b2e8-d3c8-4ea7-97dc-fce85ad85856",
+    "title": "Cliffs of Moher",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cliffs_of_Moher_with_Sea_Thrift.jpg/1920px-Cliffs_of_Moher_with_Sea_Thrift.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cliffs_of_Moher_with_Sea_Thrift.jpg/500px-Cliffs_of_Moher_with_Sea_Thrift.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Karie Kuiper",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cliffs_of_Moher_with_Sea_Thrift.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Cliffs of Moher an der Westküste Irlands fallen bis zu etwa 200 Meter steil in den Atlantik ab. Im Vordergrund blüht rosa Grasnelke auf den Felsen, die sich hier weit an der Küste entlangziehen.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "IE"
+    ],
+    "added": "2026-12-14T05:24:14"
+  },
+  {
     "id": "b1946530-600f-486b-acee-01499732554c",
     "title": "Kuppel von San Francisco",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/CupulaIglesiaSanFrancisco.JPG/1920px-CupulaIglesiaSanFrancisco.JPG",
