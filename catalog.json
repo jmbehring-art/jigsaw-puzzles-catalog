@@ -1,5 +1,86 @@
 [
   {
+    "id": "ae2f29d1-e80e-45d5-9fab-e16838733ced",
+    "title": "Mauern der Burg von Elmina",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Elmina_Castle_39.jpg/1920px-Elmina_Castle_39.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Elmina_Castle_39.jpg/500px-Elmina_Castle_39.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "HijabGirl1",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_39.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Hinter den weiß gekalkten Mauern der Burg von Elmina wiegen sich Kokospalmen im Wind. Die Festung liegt direkt am Atlantik an der Küste Ghanas.",
+    "tags": [
+      "Afrika",
+      "Burgen & Schlösser",
+      "GH"
+    ],
+    "added": "2026-12-16T09:41:46"
+  },
+  {
+    "id": "465c5199-708d-4435-8f13-d7a2ba0a3fbb",
+    "title": "Innenhof der Burg von Elmina",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Elmina_Castle_170.jpg/1920px-Elmina_Castle_170.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Elmina_Castle_170.jpg/500px-Elmina_Castle_170.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "HijabGirl1",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Elmina_Castle_170.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Burg São Jorge da Mina in Elmina wurde 1482 von Portugiesen gebaut und ist eines der ältesten europäischen Bauwerke südlich der Sahara. Heute ist sie ein Museum und gehört zum Welterbe der UNESCO.",
+    "tags": [
+      "Afrika",
+      "Burgen & Schlösser",
+      "GH"
+    ],
+    "added": "2026-12-16T09:41:45"
+  },
+  {
+    "id": "d7ca892e-b02d-4376-acf9-7b36ec0d1a58",
+    "title": "Hängebrücken im Kakum-Nationalpark",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Drone_shots_of_the_Kakum_Nationa_Park_07.jpg/1920px-Drone_shots_of_the_Kakum_Nationa_Park_07.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Drone_shots_of_the_Kakum_Nationa_Park_07.jpg/500px-Drone_shots_of_the_Kakum_Nationa_Park_07.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "daSupremo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Drone_shots_of_the_Kakum_Nationa_Park_07.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Im Kakum-Nationalpark führen schmale Hängebrücken hoch oben durch die Baumkronen des Regenwalds. Von dort sieht man Vögel und Schmetterlinge, die man vom Boden aus nie entdecken würde.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "GH"
+    ],
+    "mystery": true,
+    "added": "2026-12-16T09:41:44"
+  },
+  {
+    "id": "77195f13-7269-4176-b043-3a4bb37b0edb",
+    "title": "Wasserfall von Wli",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wli_Lower_Fall-4.jpg/1280px-Wli_Lower_Fall-4.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wli_Lower_Fall-4.jpg/500px-Wli_Lower_Fall-4.jpg",
+    "width": 1280,
+    "height": 1707,
+    "credit": "Stig Nygaard",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Wli_Lower_Fall-4.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Wli-Fälle im Osten Ghanas stürzen über eine hohe Felswand in einen kleinen Teich. Sie gelten als höchster Wasserfall Westafrikas, und in den Felsen rundherum leben große Kolonien von Flughunden.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "GH"
+    ],
+    "added": "2026-12-16T09:41:43"
+  },
+  {
     "id": "8f7c870b-dee9-4613-a23a-c6d600a0c5cb",
     "title": "Die letzte Fahrt der Temeraire",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/1920px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg",
