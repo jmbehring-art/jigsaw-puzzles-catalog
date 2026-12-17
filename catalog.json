@@ -1,5 +1,86 @@
 [
   {
+    "id": "b76173b1-6cb0-46c7-84fe-87575d23c0de",
+    "title": "Wasserfall Pha Suam",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Laos%2C_Pha_Suam_Waterfall.jpg/1920px-Laos%2C_Pha_Suam_Waterfall.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Laos%2C_Pha_Suam_Waterfall.jpg/500px-Laos%2C_Pha_Suam_Waterfall.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Pierre André Leclercq",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Laos,_Pha_Suam_Waterfall.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Am Pha-Suam-Wasserfall auf dem Bolaven-Plateau im Süden von Laos stürzt das Wasser über dunkle Basaltfelsen. Besonders in der Regenzeit führt er gewaltige Wassermassen.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "LA"
+    ],
+    "added": "2026-12-17T18:49:11"
+  },
+  {
+    "id": "b762450f-d33b-4e2e-9021-933f48eff49c",
+    "title": "Vat Pa Phai in Luang Prabang",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Vat_Pa_Phai_temple_in_its_garden_with_orange_marigold%2C_clouds_and_blue_sky%2C_in_Luang_Prabang.jpg/1920px-Vat_Pa_Phai_temple_in_its_garden_with_orange_marigold%2C_clouds_and_blue_sky%2C_in_Luang_Prabang.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Vat_Pa_Phai_temple_in_its_garden_with_orange_marigold%2C_clouds_and_blue_sky%2C_in_Luang_Prabang.jpg/500px-Vat_Pa_Phai_temple_in_its_garden_with_orange_marigold%2C_clouds_and_blue_sky%2C_in_Luang_Prabang.jpg",
+    "width": 1920,
+    "height": 1444,
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vat_Pa_Phai_temple_in_its_garden_with_orange_marigold,_clouds_and_blue_sky,_in_Luang_Prabang.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Tempel Vat Pa Phai steht in der alten Königsstadt Luang Prabang, die zum Welterbe der UNESCO gehört. Sein geschwungenes, mehrstufiges Dach leuchtet über einem Garten mit orangefarbenen Studentenblumen.",
+    "tags": [
+      "Asien",
+      "Städte & Dörfer",
+      "LA"
+    ],
+    "added": "2026-12-17T18:49:10"
+  },
+  {
+    "id": "9f4e7d50-8835-41f0-ae1e-59af823d80bf",
+    "title": "Die Ebene der Tonkrüge",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/20171115_Plain_of_Jars_-_archaeological_site_number_3_-_Laos_-_2783_DxO.jpg/1920px-20171115_Plain_of_Jars_-_archaeological_site_number_3_-_Laos_-_2783_DxO.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/20171115_Plain_of_Jars_-_archaeological_site_number_3_-_Laos_-_2783_DxO.jpg/500px-20171115_Plain_of_Jars_-_archaeological_site_number_3_-_Laos_-_2783_DxO.jpg",
+    "width": 1920,
+    "height": 1272,
+    "credit": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_-_archaeological_site_number_3_-_Laos_-_2783_DxO.jpg",
+    "site": "Wikimedia Commons",
+    "about": "In der Ebene der Tonkrüge bei Phonsavan stehen Hunderte riesige Steingefäße, manche über zwei Meter hoch. Wer sie vor rund 2000 Jahren gemacht hat und wozu, ist bis heute nicht ganz geklärt.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "LA"
+    ],
+    "mystery": true,
+    "added": "2026-12-17T18:49:09"
+  },
+  {
+    "id": "824d4385-9d3e-4a81-9ac7-19e8f1c4d5cd",
+    "title": "Karstberge und Reisfelder",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Karst_peaks_and_green_paddy_fields_under_a_stormy_sky%2C_South_view_from_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg/1920px-Karst_peaks_and_green_paddy_fields_under_a_stormy_sky%2C_South_view_from_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Karst_peaks_and_green_paddy_fields_under_a_stormy_sky%2C_South_view_from_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg/500px-Karst_peaks_and_green_paddy_fields_under_a_stormy_sky%2C_South_view_from_Mount_Nam_Xay%2C_Vang_Vieng%2C_Laos.jpg",
+    "width": 1920,
+    "height": 1080,
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Karst_peaks_and_green_paddy_fields_under_a_stormy_sky,_South_view_from_Mount_Nam_Xay,_Vang_Vieng,_Laos.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Steile, grün bewachsene Kalksteinberge ragen in Laos aus der weiten Ebene. Zu ihren Füßen liegen Dörfer und leuchtend grüne Reisfelder, über denen sich dunkle Regenwolken auftürmen.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "LA"
+    ],
+    "added": "2026-12-17T18:49:08"
+  },
+  {
     "id": "ae2f29d1-e80e-45d5-9fab-e16838733ced",
     "title": "Mauern der Burg von Elmina",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Elmina_Castle_39.jpg/1920px-Elmina_Castle_39.jpg",
