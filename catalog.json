@@ -1,5 +1,86 @@
 [
   {
+    "id": "68aa8147-33ae-4f35-bf37-3561a65b843e",
+    "title": "Pancake Rocks",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/PancakeRocks_MC.jpg/1920px-PancakeRocks_MC.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/PancakeRocks_MC.jpg/500px-PancakeRocks_MC.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Christian Mehlführer",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:PancakeRocks_MC.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Pancake Rocks bei Punakaiki sehen aus wie riesige Stapel aus Pfannkuchen. Die Kalksteinschichten wurden vom Meer ausgewaschen; bei hohem Wellengang schießt das Wasser durch Löcher im Fels in die Höhe.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "NZ"
+    ],
+    "mystery": true,
+    "added": "2026-12-18T07:32:28"
+  },
+  {
+    "id": "0a0dc608-10f7-492d-aba6-0490bb42dbf0",
+    "title": "Larnach Castle in Dunedin",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Larnach_Castle%2C_Dunedin%2C_New_Zealand.jpg/1920px-Larnach_Castle%2C_Dunedin%2C_New_Zealand.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Larnach_Castle%2C_Dunedin%2C_New_Zealand.jpg/500px-Larnach_Castle%2C_Dunedin%2C_New_Zealand.jpg",
+    "width": 1920,
+    "height": 1397,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Larnach_Castle,_Dunedin,_New_Zealand.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Larnach Castle bei Dunedin wurde ab 1871 für einen reichen Bankier gebaut. Es gilt als einziges Schloss Neuseelands und ist von einem großen Garten umgeben.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Burgen & Schlösser",
+      "NZ"
+    ],
+    "added": "2026-12-18T07:32:27"
+  },
+  {
+    "id": "63914ed4-9656-41b8-8c6d-45d12b39ee70",
+    "title": "Blauer See im Mount-Cook-Nationalpark",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Blue_Lake_in_Mount_Cook_National_Park.jpg/1920px-Blue_Lake_in_Mount_Cook_National_Park.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Blue_Lake_in_Mount_Cook_National_Park.jpg/500px-Blue_Lake_in_Mount_Cook_National_Park.jpg",
+    "width": 1920,
+    "height": 1329,
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Blue_Lake_in_Mount_Cook_National_Park.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Unter grauen Felsgipfeln liegt ein kleiner See zwischen Gebüsch und Steinen. Im Mount-Cook-Nationalpark gibt es viele solcher Seen, die Gletscher einst hinterlassen haben.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "NZ"
+    ],
+    "added": "2026-12-18T07:32:26"
+  },
+  {
+    "id": "1407bb17-e9d0-43ca-93a8-e2a50df722fa",
+    "title": "Aoraki / Mount Cook",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aoraki_-_Mt_Cook%2C_Aoraki_-_Mount_Cook_National_Park%2C_New_Zealand.jpg/1920px-Aoraki_-_Mt_Cook%2C_Aoraki_-_Mount_Cook_National_Park%2C_New_Zealand.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Aoraki_-_Mt_Cook%2C_Aoraki_-_Mount_Cook_National_Park%2C_New_Zealand.jpg/500px-Aoraki_-_Mt_Cook%2C_Aoraki_-_Mount_Cook_National_Park%2C_New_Zealand.jpg",
+    "width": 1920,
+    "height": 1008,
+    "credit": "Michal Klajban",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aoraki_-_Mt_Cook,_Aoraki_-_Mount_Cook_National_Park,_New_Zealand.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Aoraki, auf Englisch Mount Cook, ist mit gut 3700 Metern der höchste Berg Neuseelands. Er erhebt sich über ein langes Gletschertal in den Südalpen der Südinsel.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "NZ"
+    ],
+    "added": "2026-12-18T07:32:25"
+  },
+  {
     "id": "b76173b1-6cb0-46c7-84fe-87575d23c0de",
     "title": "Wasserfall Pha Suam",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Laos%2C_Pha_Suam_Waterfall.jpg/1920px-Laos%2C_Pha_Suam_Waterfall.jpg",
