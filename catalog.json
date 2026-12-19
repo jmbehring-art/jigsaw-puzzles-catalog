@@ -1,5 +1,102 @@
 [
   {
+    "id": "1fd1ce54-beba-4918-9fe1-0ab98ceec048",
+    "title": "Die Ährenleserinnen",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1920px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/500px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    "width": 1920,
+    "height": 1437,
+    "credit": "Jean-François Millet",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Jean-François Millet malte 1857 drei Bäuerinnen, die nach der Ernte die liegen gebliebenen Ähren auflesen. Im Hintergrund türmen sich die Garben der Gutsherren. Der Realismus zeigte erstmals einfache Arbeit als würdiges Thema der großen Malerei.",
+    "tags": [
+      "Kunst"
+    ],
+    "added": "2026-12-19T07:20:49"
+  },
+  {
+    "id": "b3858475-895a-4af7-98ee-ef831d0ff018",
+    "title": "Blauer Leguan",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cayman_islands_blue_iguana_conservancy_blue_iguana_day_may_8_2023_15.jpg/1920px-Cayman_islands_blue_iguana_conservancy_blue_iguana_day_may_8_2023_15.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cayman_islands_blue_iguana_conservancy_blue_iguana_day_may_8_2023_15.jpg/500px-Cayman_islands_blue_iguana_conservancy_blue_iguana_day_may_8_2023_15.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Nataliar77",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cayman_islands_blue_iguana_conservancy_blue_iguana_day_may_8_2023_15.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Blaue Leguan lebt nur auf Grand Cayman und war fast ausgestorben. Dank eines Schutzprogramms streifen heute wieder Hunderte dieser großen Echsen durch den Wald.",
+    "tags": [
+      "Nordamerika",
+      "Tiere",
+      "KY"
+    ],
+    "added": "2026-12-19T07:20:48"
+  },
+  {
+    "id": "1cfcb59d-1110-4efa-9f05-9b0948366297",
+    "title": "Nationalmuseum der Kaimaninseln",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cayman_Islands_National_Museum.jpg/1920px-Cayman_Islands_National_Museum.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cayman_Islands_National_Museum.jpg/500px-Cayman_Islands_National_Museum.jpg",
+    "width": 1920,
+    "height": 1348,
+    "credit": "Coolcaesar",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cayman_Islands_National_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Das Nationalmuseum in George Town ist eines der ältesten Gebäude der Kaimaninseln. In dem weißen Holzhaus mit rotem Dach waren früher Gericht, Gefängnis und Versammlungssaal untergebracht.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "KY"
+    ],
+    "added": "2026-12-19T07:20:47"
+  },
+  {
+    "id": "1e9b93c3-edf2-4a48-9360-d769863b3d93",
+    "title": "Grand Cayman von oben",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cayman_Islands_2005_087.jpg/1920px-Cayman_Islands_2005_087.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cayman_Islands_2005_087.jpg/500px-Cayman_Islands_2005_087.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Salvatore Freni Jr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cayman_Islands_2005_087.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Aus dem Flugzeug sieht man die flache Insel Grand Cayman mit ihren Lagunen und Kanälen. Rundherum leuchtet die Karibik in allen Blau- und Grüntönen.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "KY"
+    ],
+    "added": "2026-12-19T07:20:46"
+  },
+  {
+    "id": "b2c6eaf4-5732-47a7-a71b-b01669f8dcdd",
+    "title": "Kaibo Beach auf Grand Cayman",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cayman_Islands_-_Kaibo_Beach.jpg/1920px-Cayman_Islands_-_Kaibo_Beach.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cayman_Islands_-_Kaibo_Beach.jpg/500px-Cayman_Islands_-_Kaibo_Beach.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "P. Hughes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cayman_Islands_-_Kaibo_Beach.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Am Kaibo Beach im Norden von Grand Cayman liegt das Wasser flach und klar über dem hellen Sand. Unter Palmen stehen Liegestühle und kleine Häuser am Ufer.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "KY"
+    ],
+    "added": "2026-12-19T07:20:45"
+  },
+  {
     "id": "68aa8147-33ae-4f35-bf37-3561a65b843e",
     "title": "Pancake Rocks",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/PancakeRocks_MC.jpg/1920px-PancakeRocks_MC.jpg",
