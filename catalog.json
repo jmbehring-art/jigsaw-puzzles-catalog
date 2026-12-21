@@ -1,5 +1,85 @@
 [
   {
+    "id": "f90bb40f-53fe-4140-a56b-b301f5bfe79a",
+    "title": "Gutmannshöhle",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gutmana_ala3_8sep07.jpg/1920px-Gutmana_ala3_8sep07.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gutmana_ala3_8sep07.jpg/500px-Gutmana_ala3_8sep07.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Gatis Pāvils",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gutmana_ala3_8sep07.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Gutmannshöhle (lettisch Gūtmaņa ala) bei Sigulda ist die größte Höhle des Baltikums. Seit Jahrhunderten ritzen Besucher ihre Namen in den roten Sandstein; um die Höhle rankt sich die Sage von der Rose von Turaida.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "LV"
+    ],
+    "mystery": true,
+    "added": "2026-12-21T13:13:29"
+  },
+  {
+    "id": "53fd6ded-132d-44be-8e91-1fa1a51b466a",
+    "title": "Tal der Gauja bei Sigulda",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gaujas_senleja_Sigulda.jpg/1920px-Gaujas_senleja_Sigulda.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gaujas_senleja_Sigulda.jpg/500px-Gaujas_senleja_Sigulda.jpg",
+    "width": 1920,
+    "height": 865,
+    "credit": "Biafra",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "https://commons.wikimedia.org/wiki/File:Gaujas_senleja_Sigulda.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Bei Sigulda hat sich die Gauja tief in den Sandstein gegraben. Das bewaldete Flusstal gehört zum ältesten Nationalpark Lettlands und wird wegen seiner Hügel auch „Livländische Schweiz“ genannt.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "LV"
+    ],
+    "added": "2026-12-21T13:13:28"
+  },
+  {
+    "id": "9c2d8e87-7cc5-4bb0-a18a-06092e573458",
+    "title": "Rigaer Schloss",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Riga_Landmarks_56.jpg/1920px-Riga_Landmarks_56.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Riga_Landmarks_56.jpg/500px-Riga_Landmarks_56.jpg",
+    "width": 1920,
+    "height": 934,
+    "credit": "Scotch Mist",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Riga_Landmarks_56.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Das Rigaer Schloss steht am Ufer der Daugava und wurde vom Livländischen Orden gebaut. Heute ist es der Amtssitz des lettischen Präsidenten.",
+    "tags": [
+      "Europa",
+      "Burgen & Schlösser",
+      "LV"
+    ],
+    "added": "2026-12-21T13:13:27"
+  },
+  {
+    "id": "5af08eaa-eb69-4bc2-a251-77b4434b38d2",
+    "title": "Blick über die Altstadt von Riga",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG/1920px-Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG/500px-Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG",
+    "width": 1920,
+    "height": 1246,
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+    "site": "Wikimedia Commons",
+    "about": "Vom Turm der Petrikirche schaut man über die roten Dächer der Altstadt von Riga bis zur Daugava. Die Hauptstadt Lettlands wurde im Mittelalter von deutschen Kaufleuten gegründet und gehört zum Welterbe der UNESCO.",
+    "tags": [
+      "Europa",
+      "Städte & Dörfer",
+      "LV"
+    ],
+    "added": "2026-12-21T13:13:26"
+  },
+  {
     "id": "d064394f-5c93-437d-9ff3-9b30feed3fa6",
     "title": "Adventskranz am 4. Advent",
     "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/d064394f-5c93-437d-9ff3-9b30feed3fa6.jpg",
