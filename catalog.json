@@ -1,5 +1,85 @@
 [
   {
+    "id": "ab75bc72-bef1-4d8f-8f0a-e5ef41565a84",
+    "title": "Bunte Häuser an der Convict Bay",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay%2C_St_George%27s%2C_Imperial_fortress_of_Bermuda.jpg/1920px-Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay%2C_St_George%27s%2C_Imperial_fortress_of_Bermuda.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay%2C_St_George%27s%2C_Imperial_fortress_of_Bermuda.jpg/500px-Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay%2C_St_George%27s%2C_Imperial_fortress_of_Bermuda.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Aodhdubh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay,_St_George%27s,_Imperial_fortress_of_Bermuda.jpg",
+    "site": "Wikimedia Commons",
+    "about": "An der Convict Bay in St. George's leuchten Häuser in Rosa, Blau und Weiß über dem Wasser. Die pastellfarbenen Fassaden sind typisch für die Bermudas.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "BM"
+    ],
+    "added": "2026-12-21T13:26:15"
+  },
+  {
+    "id": "b8303c4d-dfdc-4466-82fb-2592c5d09628",
+    "title": "Bucht bei Fort St. Catherine",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Between_Tobacco_Bay_and_Fort_St._Catherine.jpg/1920px-Between_Tobacco_Bay_and_Fort_St._Catherine.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Between_Tobacco_Bay_and_Fort_St._Catherine.jpg/500px-Between_Tobacco_Bay_and_Fort_St._Catherine.jpg",
+    "width": 1920,
+    "height": 1272,
+    "credit": "dbking",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Between_Tobacco_Bay_and_Fort_St._Catherine.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Zwischen der Tobacco Bay und dem Fort St. Catherine liegt eine stille Bucht mit türkisfarbenem Wasser. Kleine Boote schaukeln vor den felsigen Ufern.",
+    "tags": [
+      "Nordamerika",
+      "Natur",
+      "BM"
+    ],
+    "added": "2026-12-21T13:26:14"
+  },
+  {
+    "id": "0397b226-b855-4bb4-ade0-657b0fd37d3a",
+    "title": "Einfahrt nach St. George's",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bermuda_-_Entering_St_George%27s_Harbour_-_panoramio_-_David_Broad.jpg/1920px-Bermuda_-_Entering_St_George%27s_Harbour_-_panoramio_-_David_Broad.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Bermuda_-_Entering_St_George%27s_Harbour_-_panoramio_-_David_Broad.jpg/500px-Bermuda_-_Entering_St_George%27s_Harbour_-_panoramio_-_David_Broad.jpg",
+    "width": 1920,
+    "height": 1275,
+    "credit": "David Broad",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bermuda_-_Entering_St_George%27s_Harbour_-_panoramio_-_David_Broad.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Schiffe erreichen den Hafen von St. George's durch eine schmale Durchfahrt. Am Ufer reihen sich bunte Häuser mit hellen Dächern aneinander.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "BM"
+    ],
+    "added": "2026-12-21T13:26:13"
+  },
+  {
+    "id": "516ea895-7079-488d-9736-2ae01d68b8f3",
+    "title": "Hafen von St. George's",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/St._George%27s-2.jpg/1920px-St._George%27s-2.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/St._George%27s-2.jpg/500px-St._George%27s-2.jpg",
+    "width": 1920,
+    "height": 1275,
+    "credit": "Captain-tucker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:St._George%27s-2.jpg",
+    "site": "Wikimedia Commons",
+    "about": "St. George's ist die älteste Stadt der Bermudas und gehört zum Welterbe der UNESCO. Die weißen Dächer der Häuser sind so gebaut, dass sie Regenwasser auffangen, denn Flüsse gibt es auf den Inseln nicht.",
+    "tags": [
+      "Nordamerika",
+      "Städte & Dörfer",
+      "BM"
+    ],
+    "added": "2026-12-21T13:26:12"
+  },
+  {
     "id": "f90bb40f-53fe-4140-a56b-b301f5bfe79a",
     "title": "Gutmannshöhle",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gutmana_ala3_8sep07.jpg/1920px-Gutmana_ala3_8sep07.jpg",
