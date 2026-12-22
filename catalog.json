@@ -1,5 +1,103 @@
 [
   {
+    "id": "1294f9b5-2d9e-4c0a-bd60-e785b4b19e3c",
+    "title": "Impression, Sonnenaufgang",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1920px-Monet_-_Impression%2C_Sunrise.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/500px-Monet_-_Impression%2C_Sunrise.jpg",
+    "width": 1920,
+    "height": 1489,
+    "credit": "Claude Monet",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Claude Monet malte 1872 den Hafen von Le Havre im Morgendunst, mit einer orangeroten Sonne über dem Wasser. Ein Kritiker spottete über den Titel – und gab damit dem Impressionismus seinen Namen.",
+    "tags": [
+      "Kunst"
+    ],
+    "added": "2026-12-22T07:16:25"
+  },
+  {
+    "id": "fc0e365a-fe2d-4efc-8f34-fb2128728666",
+    "title": "Comuna 13 in Medellín",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Comuna_13%2C_Medell%C3%ADn_04.jpg/1920px-Comuna_13%2C_Medell%C3%ADn_04.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Comuna_13%2C_Medell%C3%ADn_04.jpg/500px-Comuna_13%2C_Medell%C3%ADn_04.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Comuna_13,_Medell%C3%ADn_04.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die bunten Backsteinhäuser der Comuna 13 ziehen sich in Medellín die Berghänge hinauf. Das früher arme Viertel ist heute für seine Rolltreppen im Freien und seine Wandbilder bekannt.",
+    "tags": [
+      "Südamerika",
+      "Städte & Dörfer",
+      "CO"
+    ],
+    "added": "2026-12-22T07:16:24"
+  },
+  {
+    "id": "2066125e-2f13-4c41-819f-854933a0a71a",
+    "title": "Bunte Hauswand in Guatapé",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Colombia-Guatape-Fachadas_02.jpg/1920px-Colombia-Guatape-Fachadas_02.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Colombia-Guatape-Fachadas_02.jpg/500px-Colombia-Guatape-Fachadas_02.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Javier Perez Montes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Colombia-Guatape-Fachadas_02.jpg",
+    "site": "Wikimedia Commons",
+    "about": "In Guatapé sind die Sockel der Häuser mit bunten Reliefs verziert, den sogenannten Zócalos. Sie zeigen Tiere, Blumen oder Szenen aus dem Leben des Ortes.",
+    "tags": [
+      "Südamerika",
+      "Städte & Dörfer",
+      "CO"
+    ],
+    "mystery": true,
+    "added": "2026-12-22T07:16:23"
+  },
+  {
+    "id": "5fe66ffc-1f39-4607-b8d1-31ff513fdff0",
+    "title": "Stausee von Guatapé",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Guatap%C3%A9_-_Colombia.jpg/1920px-Guatap%C3%A9_-_Colombia.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Guatap%C3%A9_-_Colombia.jpg/500px-Guatap%C3%A9_-_Colombia.jpg",
+    "width": 1920,
+    "height": 1060,
+    "credit": "Jmanupo3008",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Guatap%C3%A9_-_Colombia.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Stausee von El Peñol und Guatapé breitet sich mit unzähligen Buchten und Inseln zwischen grünen Hügeln aus. Den schönsten Blick hat man vom Felsen El Peñón, auf den über 700 Stufen führen.",
+    "tags": [
+      "Südamerika",
+      "Natur",
+      "CO"
+    ],
+    "added": "2026-12-22T07:16:22"
+  },
+  {
+    "id": "50a6d29e-934e-44e5-84f7-a620578e1470",
+    "title": "Uhrturm-Tor in Cartagena",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Puerta_del_Reloj%2C_Cartagena_03.jpg/1920px-Puerta_del_Reloj%2C_Cartagena_03.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Puerta_del_Reloj%2C_Cartagena_03.jpg/500px-Puerta_del_Reloj%2C_Cartagena_03.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Bernard Gagnon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Puerta_del_Reloj,_Cartagena_03.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Das Tor mit dem Uhrturm ist der Haupteingang in die ummauerte Altstadt von Cartagena. Die Hafenstadt an der Karibik war in der Kolonialzeit stark befestigt und gehört heute zum Welterbe der UNESCO.",
+    "tags": [
+      "Südamerika",
+      "Städte & Dörfer",
+      "CO"
+    ],
+    "added": "2026-12-22T07:16:21"
+  },
+  {
     "id": "ab75bc72-bef1-4d8f-8f0a-e5ef41565a84",
     "title": "Bunte Häuser an der Convict Bay",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay%2C_St_George%27s%2C_Imperial_fortress_of_Bermuda.jpg/1920px-Sea_Cadet_Corps_TS_Admiral_Somers_at_Convict_Bay%2C_St_George%27s%2C_Imperial_fortress_of_Bermuda.jpg",
