@@ -1,5 +1,119 @@
 [
   {
+    "id": "159f97b9-84d0-4ba4-9ec5-1f0647f07228",
+    "title": "Hibiskusblüte mit Bläuling",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lesser_grass_blue_%28Zizina_otis%29_on_Hibiscus_flower_Koror.jpg/1920px-Lesser_grass_blue_%28Zizina_otis%29_on_Hibiscus_flower_Koror.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lesser_grass_blue_%28Zizina_otis%29_on_Hibiscus_flower_Koror.jpg/500px-Lesser_grass_blue_%28Zizina_otis%29_on_Hibiscus_flower_Koror.jpg",
+    "width": 1920,
+    "height": 1440,
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lesser_grass_blue_(Zizina_otis)_on_Hibiscus_flower_Koror.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Auf einer großen roten Hibiskusblüte sitzt ein kleiner Bläuling. Hibiskus blüht in Palau das ganze Jahr.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Blumen",
+      "PW"
+    ],
+    "added": "2026-12-25T07:48:44"
+  },
+  {
+    "id": "cf3c296c-b66b-4529-8c9f-a19d473011c5",
+    "title": "Halsband-Liest auf Koror",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Collared_kingfisher_%28Todiramphus_chloris_teraokai%29_Koror.jpg/1920px-Collared_kingfisher_%28Todiramphus_chloris_teraokai%29_Koror.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Collared_kingfisher_%28Todiramphus_chloris_teraokai%29_Koror.jpg/500px-Collared_kingfisher_%28Todiramphus_chloris_teraokai%29_Koror.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Collared_kingfisher_(Todiramphus_chloris_teraokai)_Koror.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Halsband-Liest gehört zu den Eisvögeln. Mit seinem blauen Rücken und dem weißen Kragen ist er auf den Inseln von Palau häufig zu sehen.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Tiere",
+      "PW"
+    ],
+    "added": "2026-12-25T07:48:43"
+  },
+  {
+    "id": "13a174df-717c-4793-9302-6641f31269bf",
+    "title": "Quallensee auf Eil Malk",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jellyfish_Lake_aerial_%28March_2008%29.jpg/1920px-Jellyfish_Lake_aerial_%28March_2008%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jellyfish_Lake_aerial_%28March_2008%29.jpg/500px-Jellyfish_Lake_aerial_%28March_2008%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Lukas from Munich, Germany",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Jellyfish_Lake_aerial_(March_2008).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Mitten im Urwald der Insel Eil Malk liegt der Quallensee. In seinem Salzwasser leben Millionen goldener Quallen, die kaum nesseln.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "PW"
+    ],
+    "added": "2026-12-25T07:48:42"
+  },
+  {
+    "id": "cacf23ee-3c9c-4708-a122-3fb13081e37f",
+    "title": "Rock Islands von Palau",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg/1920px-Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg/500px-Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg",
+    "width": 1920,
+    "height": 1260,
+    "credit": "Luka Peternel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die Rock Islands sind Hunderte kleiner, dicht bewachsener Kalkinseln in einer Lagune. Sie gehören zum Welterbe der UNESCO.",
+    "tags": [
+      "Australien & Ozeanien",
+      "Natur",
+      "PW"
+    ],
+    "added": "2026-12-25T07:48:41"
+  },
+  {
+    "id": "d7aa388a-8a44-455f-9ac8-5776a15d8018",
+    "title": "Winterabend am Jägersee",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kleinarl_J%C3%A4gersee_20180209.jpg/1920px-Kleinarl_J%C3%A4gersee_20180209.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kleinarl_J%C3%A4gersee_20180209.jpg/500px-Kleinarl_J%C3%A4gersee_20180209.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Uoaei1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kleinarl_J%C3%A4gersee_20180209.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Am Jägersee im Salzburger Land liegen verschneite Häuser zwischen hohen Bergen. In der blauen Stunde brennt schon Licht in den Fenstern.",
+    "tags": [
+      "Europa",
+      "Natur"
+    ],
+    "mystery": true,
+    "added": "2026-12-25T07:48:40"
+  },
+  {
+    "id": "7be3e7da-1848-4101-b713-09ae01d2029e",
+    "title": "Festessen am ersten Weihnachtsfeiertag",
+    "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/7be3e7da-1848-4101-b713-09ae01d2029e.jpg",
+    "thumbUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/7be3e7da-1848-4101-b713-09ae01d2029e_thumb.jpg",
+    "width": 1920,
+    "height": 1072,
+    "credit": "Mit KI erzeugt (Gemini)",
+    "about": "Auf dem gedeckten Tisch steht der knusprige Weihnachtsbraten mit Rotkohl und Klößen. Der Christbaum leuchtet, im Kamin brennt ein Feuer, und vor dem Fenster liegt Schnee.",
+    "tags": [
+      "Illustration"
+    ],
+    "added": "2026-12-25T07:48:39"
+  },
+  {
     "id": "0d42cf1e-7060-4f8d-9668-2e94440ccc9d",
     "title": "Fluss Valira in Andorra la Vella",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/R%C3%ADo_Valira%2C_Andorra_la_Vieja%2C_Andorra%2C_2013-12-29%2C_DD_01.JPG/1920px-R%C3%ADo_Valira%2C_Andorra_la_Vieja%2C_Andorra%2C_2013-12-29%2C_DD_01.JPG",
