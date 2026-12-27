@@ -1,5 +1,85 @@
 [
   {
+    "id": "2a8a3a16-68a7-449f-af75-221daf1c30e4",
+    "title": "Alte Häuser in Kampot",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2016_Kampot%2C_Old_Market_Street%2C_Domy-sklepy_%2801%29.jpg/1920px-2016_Kampot%2C_Old_Market_Street%2C_Domy-sklepy_%2801%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/2016_Kampot%2C_Old_Market_Street%2C_Domy-sklepy_%2801%29.jpg/500px-2016_Kampot%2C_Old_Market_Street%2C_Domy-sklepy_%2801%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2016_Kampot,_Old_Market_Street,_Domy-sklepy_(01).jpg",
+    "site": "Wikimedia Commons",
+    "about": "In der Altstadt von Kampot stehen noch viele Ladenhäuser aus der französischen Kolonialzeit. Unten waren Geschäfte, oben wohnten die Familien.",
+    "tags": [
+      "Asien",
+      "Städte & Dörfer",
+      "KH"
+    ],
+    "added": "2026-12-27T08:54:33"
+  },
+  {
+    "id": "ee702e29-72e3-4a68-9174-152ba0bb3152",
+    "title": "Lotosteich in Kampot",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2016_Kampot%2C_Staw_lotos%C3%B3w_%2807%29.jpg/1920px-2016_Kampot%2C_Staw_lotos%C3%B3w_%2807%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2016_Kampot%2C_Staw_lotos%C3%B3w_%2807%29.jpg/500px-2016_Kampot%2C_Staw_lotos%C3%B3w_%2807%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2016_Kampot,_Staw_lotos%C3%B3w_(07).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Im Lotosteich mitten in Kampot schwimmen unzählige runde Blätter auf dem Wasser. Die Lotosblume ist in Kambodscha ein Zeichen für Reinheit.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "KH"
+    ],
+    "added": "2026-12-27T08:54:32"
+  },
+  {
+    "id": "26f64189-201c-4955-9c9e-a261c5567c2d",
+    "title": "Sonnenuntergang in Kampot",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2016_Kampot%2C_Zach%C3%B3d_s%C5%82o%C5%84ca_nad_rzek%C4%85_Praek_Tuek_Chhu_%2820%29.jpg/1920px-2016_Kampot%2C_Zach%C3%B3d_s%C5%82o%C5%84ca_nad_rzek%C4%85_Praek_Tuek_Chhu_%2820%29.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2016_Kampot%2C_Zach%C3%B3d_s%C5%82o%C5%84ca_nad_rzek%C4%85_Praek_Tuek_Chhu_%2820%29.jpg/500px-2016_Kampot%2C_Zach%C3%B3d_s%C5%82o%C5%84ca_nad_rzek%C4%85_Praek_Tuek_Chhu_%2820%29.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2016_Kampot,_Zach%C3%B3d_s%C5%82o%C5%84ca_nad_rzek%C4%85_Praek_Tuek_Chhu_(20).jpg",
+    "site": "Wikimedia Commons",
+    "about": "Über dem Fluss bei Kampot geht die Sonne hinter den Bergen unter. Ein langes Holzboot zieht als Schattenriss über das goldene Wasser.",
+    "tags": [
+      "Asien",
+      "Natur",
+      "KH"
+    ],
+    "added": "2026-12-27T08:54:31"
+  },
+  {
+    "id": "93147307-0073-40ae-9d0e-85b2e59b8e7b",
+    "title": "Bayon-Tempel in Angkor Thom",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bayon_temple_at_Angkor_Thom_01.jpg/1920px-Bayon_temple_at_Angkor_Thom_01.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bayon_temple_at_Angkor_Thom_01.jpg/500px-Bayon_temple_at_Angkor_Thom_01.jpg",
+    "width": 1920,
+    "height": 1282,
+    "credit": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bayon_temple_at_Angkor_Thom_01.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Bayon-Tempel liegt in der Mitte der alten Königsstadt Angkor Thom. Von seinen über fünfzig Türmen blicken riesige steinerne Gesichter in alle Himmelsrichtungen; gebaut wurde er um 1200.",
+    "tags": [
+      "Asien",
+      "Städte & Dörfer",
+      "KH"
+    ],
+    "added": "2026-12-27T08:54:30"
+  },
+  {
     "id": "12ae03b2-0b32-4a52-9703-489f63fbffde",
     "title": "Jaguar im Pantanal",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jaguar_%28Panthera_onca_palustris%29_female_Piquiri_River_2.JPG/1920px-Jaguar_%28Panthera_onca_palustris%29_female_Piquiri_River_2.JPG",
