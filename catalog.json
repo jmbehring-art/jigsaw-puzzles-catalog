@@ -1,5 +1,85 @@
 [
   {
+    "id": "2c2b6634-9a74-4b9a-9580-1317c4d778bf",
+    "title": "Tal bei Saksun",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Saksun%2C_Faroe_Islands_%285%29.JPG/1920px-Saksun%2C_Faroe_Islands_%285%29.JPG",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Saksun%2C_Faroe_Islands_%285%29.JPG/500px-Saksun%2C_Faroe_Islands_%285%29.JPG",
+    "width": 1920,
+    "height": 1278,
+    "credit": "Erik Christensen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://commons.wikimedia.org/wiki/File:Saksun,_Faroe_Islands_(5).JPG",
+    "site": "Wikimedia Commons",
+    "about": "Bei Saksun im Norden der Insel Streymoy schlängelt sich ein Bach durch das grüne Tal. Bäume wachsen auf den windigen Färöern kaum, dafür leben dort mehr Schafe als Menschen.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "FO"
+    ],
+    "added": "2026-12-30T00:43:05"
+  },
+  {
+    "id": "0805c490-a1dd-4b4f-a7af-2241e771f223",
+    "title": "Dorfstraße in Gásadalur",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/G%C3%A1sadalur.V%C3%A1gur.10.jpg/1920px-G%C3%A1sadalur.V%C3%A1gur.10.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/G%C3%A1sadalur.V%C3%A1gur.10.jpg/500px-G%C3%A1sadalur.V%C3%A1gur.10.jpg",
+    "width": 1920,
+    "height": 1278,
+    "credit": "Erik Christensen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:G%C3%A1sadalur.V%C3%A1gur.10.jpg",
+    "site": "Wikimedia Commons",
+    "about": "In Gásadalur auf der Insel Vágar stehen nur wenige Häuser dicht beieinander. Dunkles Holz, Steinsockel und Grasdächer prägen viele alte Dörfer der Färöer. Gleich dahinter beginnen die Berge.",
+    "tags": [
+      "Europa",
+      "Städte & Dörfer",
+      "FO"
+    ],
+    "added": "2026-12-30T00:43:04"
+  },
+  {
+    "id": "1c58ecd4-ed86-4c76-a5b8-fde590e88126",
+    "title": "Kirche von Saksun",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saksun_church_2026_01.jpg/1920px-Saksun_church_2026_01.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saksun_church_2026_01.jpg/500px-Saksun_church_2026_01.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Pasztilla aka Attila Terbócs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Saksun_church_2026_01.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Die kleine weiße Kirche von Saksun auf der Insel Streymoy hat ein Dach aus Gras. Solche Grasdächer sind auf den Färöern seit Jahrhunderten üblich, sie halten die Häuser warm und trotzen dem Wind.",
+    "tags": [
+      "Europa",
+      "Kirchen",
+      "FO"
+    ],
+    "added": "2026-12-30T00:43:03"
+  },
+  {
+    "id": "e4d2ced3-9176-4e1c-ae23-fb42f0f184dc",
+    "title": "Wasserfall Múlafossur bei Gásadalur",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/M%C3%BAlafossur2.jpg/1920px-M%C3%BAlafossur2.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/M%C3%BAlafossur2.jpg/500px-M%C3%BAlafossur2.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Ekrem Canli",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:M%C3%BAlafossur2.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Beim Dorf Gásadalur auf der Insel Vágar stürzt der Múlafossur über die Klippe direkt in den Atlantik. Über dem Dorf erheben sich grüne Berge. Bis zum Bau eines Tunnels Anfang der 2000er Jahre kam man zu Fuß nur über einen steilen Bergpfad hierher.",
+    "tags": [
+      "Europa",
+      "Natur",
+      "FO"
+    ],
+    "added": "2026-12-30T00:43:02"
+  },
+  {
     "id": "7aa8ea0a-f5e4-4948-9db6-cea695efaa28",
     "title": "Oberösterreichisches Bauernhaus",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Klimt_-_Ober%C3%B6sterreichisches_Bauernhaus.jpeg/1280px-Klimt_-_Ober%C3%B6sterreichisches_Bauernhaus.jpeg",
