@@ -1,5 +1,100 @@
 [
   {
+    "id": "ce9ac9e0-8f97-4477-b407-0a767281f9dd",
+    "title": "Küste am Atlantik",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nigeria_Landscape_26.jpg/1920px-Nigeria_Landscape_26.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nigeria_Landscape_26.jpg/500px-Nigeria_Landscape_26.jpg",
+    "width": 1920,
+    "height": 1080,
+    "credit": "MediaMOF",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nigeria_Landscape_26.jpg",
+    "site": "Wikimedia Commons",
+    "about": "An der Küste Nigerias trifft der Atlantik auf lange Sandstrände. Dahinter wachsen dichte Büsche und Wälder.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "NG"
+    ],
+    "added": "2027-01-01T09:35:46"
+  },
+  {
+    "id": "0d5b0897-c5c2-4e3a-ab6e-2242c36de577",
+    "title": "Am Olumo-Felsen",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Abeokuta_113.jpg/1920px-Abeokuta_113.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Abeokuta_113.jpg/500px-Abeokuta_113.jpg",
+    "width": 1920,
+    "height": 1436,
+    "credit": "Favouridowu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Abeokuta_113.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Olumo-Felsen bei Abeokuta bot früher den Menschen Schutz in Kriegszeiten. Heute steigen Besucher über Stufen auf seine Kuppe.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "NG"
+    ],
+    "added": "2027-01-01T09:35:45"
+  },
+  {
+    "id": "ed2219ed-0951-4cd4-9537-44af0109100b",
+    "title": "Blick über Abeokuta",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Abeokuta_city_23.jpg/1920px-Abeokuta_city_23.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Abeokuta_city_23.jpg/500px-Abeokuta_city_23.jpg",
+    "width": 1920,
+    "height": 1282,
+    "credit": "Obibillion1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Abeokuta_city_23.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Vom Olumo-Felsen aus überblickt man die Stadt Abeokuta. Ihr Name bedeutet ungefähr „unter dem Felsen“.",
+    "tags": [
+      "Afrika",
+      "Städte & Dörfer",
+      "NG"
+    ],
+    "added": "2027-01-01T09:35:44"
+  },
+  {
+    "id": "797ebc0f-49b5-47db-a33f-5628f1cf3a70",
+    "title": "Zuma Rock",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ZUMA_ROCK.jpg/1920px-ZUMA_ROCK.jpg",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ZUMA_ROCK.jpg/500px-ZUMA_ROCK.jpg",
+    "width": 1920,
+    "height": 1280,
+    "credit": "Nzenwa Chinomso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:ZUMA_ROCK.jpg",
+    "site": "Wikimedia Commons",
+    "about": "Der Zuma Rock ist ein riesiger Granitfelsen nahe der Hauptstadt Abuja. Er ragt rund 300 Meter über die Ebene und ist auf Geldscheinen Nigerias abgebildet.",
+    "tags": [
+      "Afrika",
+      "Natur",
+      "NG"
+    ],
+    "added": "2027-01-01T09:35:43"
+  },
+  {
+    "id": "213457bd-c156-49ae-907e-7d9ade24dcfd",
+    "title": "Neujahrsmorgen im Winterwald",
+    "imageUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/213457bd-c156-49ae-907e-7d9ade24dcfd.jpg",
+    "thumbUrl": "https://jmbehring-art.github.io/jigsaw-puzzles-catalog/bilder/213457bd-c156-49ae-907e-7d9ade24dcfd_thumb.jpg",
+    "width": 1920,
+    "height": 1047,
+    "credit": "Mit KI erzeugt (Gemini)",
+    "about": "Ein stiller Wintermorgen: Durch den tief verschneiten Wald führt ein Pfad voller Fußspuren. Die ersten Sonnenstrahlen färben die Wipfel golden, und hinter den Bäumen liegen verschneite Berge im Dunst.",
+    "tags": [
+      "Illustration",
+      "Natur"
+    ],
+    "added": "2027-01-01T09:35:42"
+  },
+  {
     "id": "fbf5a4a7-039e-4a9c-95dd-891c175675b9",
     "title": "Hellroter Ara in Copán",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/1920px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
